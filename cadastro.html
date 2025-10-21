@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Página de cadastro para se tornar Voluntário ou Doador da Ação Solidária Global. Preencha o formulário e junte-se a nós.">
+    <title>Cadastro | Seja Voluntário ou Doador - Ação Solidária Global</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a href="#conteudo-principal" class="skip-link">Pular para o conteúdo principal</a>
+
+    <header class="site-header">
+        <div class="logo">
+            <img src="img/ong-logo.png" alt="Logotipo da Ação Solidária Global">
+        </div>
+        <nav aria-label="Navegação Principal">
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="projetos.html">Nossos Projetos</a></li>
+                <li><a href="cadastro.html" aria-current="page">Cadastre-se</a></li>
+            </ul>
+        </nav>
+        <a href="cadastro.html" class="btn btn--cta">Quero Ajudar</a>
+    </header>
+
+    <main id="conteudo-principal">
+        <header class="pagina-header">
+            <h1>Junte-se à Nossa Rede de Apoio</h1>
+            <p>Seu cadastro é o primeiro passo para nos ajudar a transformar vidas. Utilize o formulário abaixo.</p>
+        </header>
+        
+        <form id="cadastroForm" action="#" method="post" class="form-cadastro">
+            
+            <fieldset class="bloco-pessoal">
+                <legend>1. Dados Pessoais</legend>
+                
+                <label for="nome">Nome Completo: <span aria-hidden="true">*</span></label>
+                <input type="text" id="nome" name="nome_completo" 
+                       required minlength="5" maxlength="100" 
+                       title="Por favor, digite seu nome completo, mínimo 5 caracteres.">
+                
+                <label for="email">E-mail: <span aria-hidden="true">*</span></label>
+                <input type="email" id="email" name="email" 
+                       required title="Insira um e-mail válido para contato.">
+                
+                <label for="cpf">CPF: <span aria-hidden="true">*</span></label>
+                <input type="text" id="cpf" name="cpf" 
+                       required pattern="\d{3}\.\d{3}\.\d{3}-\d{2}" 
+                       placeholder="000.000.000-00"
+                       title="Formato de CPF: 000.000.000-00">
+                
+                <label for="telefone">Telefone / WhatsApp: <span aria-hidden="true">*</span></label>
+                <input type="tel" id="telefone" name="telefone" 
+                       required pattern="\(\d{2}\) \d{4,5}-\d{4}" 
+                       placeholder="(00) 90000-0000"
+                       title="Formato de Telefone: (00) 0000-0000 ou (00) 00000-0000">
+
+                <label for="dataNascimento">Data de Nascimento: <span aria-hidden="true">*</span></label>
+                <input type="date" id="dataNascimento" name="data_nascimento" required>
+            </fieldset>
+
+            <fieldset class="bloco-endereco">
+                <legend>2. Localização e Endereço</legend>
+
+                <label for="cep">CEP: <span aria-hidden="true">*</span></label>
+                <input type="text" id="cep" name="cep" 
+                       required pattern="\d{5}-\d{3}" 
+                       placeholder="00000-000"
+                       title="Formato de CEP: 00000-000">
+                
+                <label for="endereco">Logradouro e Bairro: <span aria-hidden="true">*</span></label>
+                <input type="text" id="endereco" name="endereco" required placeholder="Rua, Avenida, Bairro (Auto-preenchido pelo CEP)">
+                
+                <label for="cidade">Cidade: <span aria-hidden="true">*</span></label>
+                <input type="text" id="cidade" name="cidade" required placeholder="Auto-preenchido">
+                
+                <label for="estado">Estado: <span aria-hidden="true">*</span></label>
+                <select id="estado" name="estado" required>
+                    <option value="" disabled selected>Selecione seu Estado (UF)</option>
+                    <option value="AC">Acre</option>
+                    <option value="AL">Alagoas</option>
+                    <option value="AP">Amapá</option>
+                    <option value="AM">Amazonas</option>
+                    <option value="BA">Bahia</option>
+                    <option value="CE">Ceará</option>
+                    <option value="DF">Distrito Federal</option>
+                    <option value="ES">Espírito Santo</option>
+                    <option value="GO">Goiás</option>
+                    <option value="MA">Maranhão</option>
+                    <option value="MT">Mato Grosso</option>
+                    <option value="MS">Mato Grosso do Sul</option>
+                    <option value="MG">Minas Gerais</option>
+                    <option value="PA">Pará</option>
+                    <option value="PB">Paraíba</option>
+                    <option value="PR">Paraná</option>
+                    <option value="PE">Pernambuco</option>
+                    <option value="PI">Piauí</option>
+                    <option value="RJ">Rio de Janeiro</option>
+                    <option value="RN">Rio Grande do Norte</option>
+                    <option value="RS">Rio Grande do Sul</option>
+                    <option value="RO">Rondônia</option>
+                    <option value="RR">Roraima</option>
+                    <option value="SC">Santa Catarina</option>
+                    <option value="SP">São Paulo</option>
+                    <option value="SE">Sergipe</option>
+                    <option value="TO">Tocantins</option>
+                </select>
+            </fieldset>
+
+            <fieldset class="bloco-interesse">
+                <legend>3. Interesse de Contribuição <span aria-hidden="true">*</span></legend>
+                
+                <div class="opcoes-interesse">
+                    <input type="checkbox" id="interesseVoluntario" name="interesse_contrib" value="voluntario">
+                    <label for="interesseVoluntario">Quero ser Voluntário</label>
+                </div>
+                
+                <div class="opcoes-interesse">
+                    <input type="checkbox" id="interesseDoador" name="interesse_contrib" value="doador">
+                    <label for="interesseDoador">Quero ser Doador/Apoiador</label>
+                </div>
+
+                <div role="alert" id="avisoContribuicao" class="alerta alerta--aviso">
+                    <p>Você deve selecionar ao menos uma opção. Se for Voluntário, entraremos em contato. Se for Doador, será redirecionado para a área de pagamento.</p>
+                </div>
+            </fieldset>
+
+            <div class="aceite-termos">
+                <input type="checkbox" id="aceiteTermos" name="aceite_termos" required>
+                <label for="aceiteTermos">Li e aceito os <a href="termos.html" target="_blank">Termos de Uso e Política de Privacidade</a>. <span aria-hidden="true">*</span></label>
+            </div>
+
+            <button type="submit" class="btn btn--cta btn--full-width">Finalizar Cadastro</button>
+        </form>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2024 Ação Solidária Global. Seus dados estão seguros. Segurança SSL.</p>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>

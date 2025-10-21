@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Conheça os projetos de educação e sustentabilidade da Ação Solidária Global. Descubra como ser voluntário e fazer sua doação.">
+    <title>Projetos e Voluntariado - Ação Solidária Global</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a href="#conteudo-principal" class="skip-link">Pular para o conteúdo principal</a>
+    
+    <header class="site-header">
+        <div class="logo">
+            <img src="img/ong-logo.png" alt="Logotipo da Ação Solidária Global">
+        </div>
+        <nav aria-label="Navegação Principal">
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="projetos.html" aria-current="page">Nossos Projetos</a></li>
+                <li><a href="cadastro.html">Cadastre-se</a></li>
+            </ul>
+        </nav>
+        <a href="cadastro.html" class="btn btn--cta">Quero Ajudar</a>
+    </header>
+
+    <main id="conteudo-principal">
+        <header class="pagina-header">
+            <h1>Projetos de Alto Impacto Social</h1>
+            <p>Seja parte da mudança. Nossos projetos são estruturados com metas claras e auditoria contínua para garantir o máximo de efetividade e transparência.</p>
+        </header>
+
+        <section id="lista-projetos" class="secao-projetos">
+            <h2>Conheça Nossas Iniciativas Atuais</h2>
+            
+            <article class="card-projeto">
+                <figure class="projeto-imagem">
+                    <img src="img/projeto1.jpg" alt="Mãos plantando uma muda verde no solo, simbolizando sustentabilidade e esperança.">
+                    <figcaption>Cuidado e plantio de mudas em parceria com escolas locais.</figcaption>
+                </figure>
+                <div class="projeto-content">
+                    <h3>1. Projeto Raízes do Futuro</h3>
+                    <p class="foco">Foco: **Meio Ambiente e Sustentabilidade Comunitária.**</p>
+                    <p>Detalhes: Iniciativa de reflorestamento em áreas urbanas degradadas. Inclui oficinas de compostagem e agricultura urbana para famílias de baixa renda, promovendo a segurança alimentar e a conscientização ambiental.</p>
+                    <aside class="indicadores-projeto">
+                        <span><strong>Beneficiados:</strong> 850 famílias</span>
+                        <span><strong>Meta de Coleta:</strong> R$ 30.000</span>
+                        <span><strong>Progresso Atual:</strong> R$ 27.000 (90%)</span>
+                    </aside>
+                    <a href="#" class="link-detalhes">Ver Relatório Detalhado do Projeto</a>
+                </div>
+            </article>
+
+            <article class="card-projeto">
+                <figure class="projeto-imagem">
+                    <img src="img/projeto-educacao.jpg" alt="Criança negra levantando a mão na sala de aula, demonstrando interesse em aprender.">
+                    <figcaption>Aulas de Inclusão Digital e reforço escolar.</figcaption>
+                </figure>
+                <div class="projeto-content">
+                    <h3>2. Projeto Conexão & Saber</h3>
+                    <p class="foco">Foco: **Educação, Inclusão Digital e Profissionalização.**</p>
+                    <p>Detalhes: Oferece laboratórios de informática, cursos de programação básica e reforço em Português/Matemática. Nosso objetivo é reduzir o *gap* educacional e preparar os jovens para o mercado de trabalho digital. Temos 85% de taxa de empregabilidade após o curso.</p>
+                    <aside class="indicadores-projeto">
+                        <span><strong>Jovens Formados:</strong> +500</span>
+                        <span><strong>Meta de Coleta:</strong> R$ 20.000</span>
+                        <span><strong>Progresso Atual:</strong> R$ 15.000 (75%)</span>
+                    </aside>
+                    <a href="#" class="link-detalhes">Leia Histórias de Sucesso</a>
+                </div>
+            </article>
+        </section>
+
+        <section id="como-ajudar">
+            <h2>Sua Ação Transforma Vidas</h2>
+
+            <article id="voluntariado">
+                <h3>Seja Voluntário</h3>
+                <p>O voluntariado é a alma da Ação Solidária. Não importa sua experiência, seu tempo e dedicação são inestimáveis. Temos vagas presenciais e remotas!</p>
+                
+                <details>
+                    <summary>Clique para ver as Oportunidades Urgentes</summary>
+                    <ul class="lista-vagas">
+                        <li>**Tutor(a) de Reforço Escolar Online:** 4h/semana (Remoto)</li>
+                        <li>**Apoio em Eventos de Captação:** Finais de semana (Presencial)</li>
+                        <li>**Desenvolvedor(a) Web:** Manutenção do site (Remoto)</li>
+                    </ul>
+                    <p class="chamada-ajuda">Interessado? <a href="cadastro.html" class="link-cta">Faça seu Cadastro como Voluntário aqui</a>.</p>
+                </details>
+            </article>
+
+            <article id="doacao">
+                <h3>Faça uma Doação</h3>
+                <p>Sua doação garante a continuidade dos projetos, compra de materiais didáticos e custeio da infraestrutura. A segurança da transação é garantida.</p>
+                <form action="cadastro.html" method="get" class="form-doacao">
+                    <fieldset>
+                        <legend>Simulação de Doação Rápida</legend>
+                        <label for="valor-sugerido">Valor Sugerido:</label>
+                        <select id="valor-sugerido" name="valor-sugerido">
+                            <option value="50">R$ 50,00 - Custeia um kit escolar</option>
+                            <option value="100">R$ 100,00 - Mantém um computador por 1 mês</option>
+                            <option value="250">R$ 250,00 - Patrocina uma oficina ambiental</option>
+                            <option value="outros">Outro Valor</option>
+                        </select>
+                        <p class="radio-group">
+                            <label><input type="radio" name="tipo-doacao" value="unica" checked> Doação Única</label>
+                            <label><input type="radio" name="tipo-doacao" value="mensal"> Doação Mensal (Recorrente)</label>
+                        </p>
+                        <p class="aviso-seguranca">Você será direcionado para a página de cadastro para finalizar o pagamento seguro.</p>
+                        <button type="submit" class="btn btn--cta">Confirmar e Doar</button>
+                    </fieldset>
+                </form>
+            </article>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2024 Ação Solidária Global. Juntos fazemos a diferença.</p>
+    </footer>
+</body>
+</html>
